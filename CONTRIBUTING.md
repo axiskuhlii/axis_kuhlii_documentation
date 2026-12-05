@@ -61,4 +61,5 @@ Before submitting any contribution:
 
 - **GitHub Organization:** https://github.com/axiskuhlii
 - **Issue Tracker:** GitHub Issues on repositories under https://github.com/axiskuhlii
-- **Maintainer Contact / Chat Channels:** `[TBD]`
+- **GitHub Discussions:** https://github.com/orgs/axiskuhlii/discussions
+- **Telegram:** https://t.me/axiskuhliiofficial

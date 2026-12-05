@@ -40,4 +40,4 @@ By submitting a pull request to an Axis Kuhlii repository, contributors confirm 
 
 ## 4. Attribution & Takedown Contact
 
-License questions, attribution corrections, or compliance inquiries: **`[TBD — Official compliance contact pending]`**.
+License questions, attribution corrections, or compliance inquiries: open an issue at https://github.com/axiskuhlii/axis_kuhlii_documentation/issues or start a compliance thread at https://github.com/orgs/axiskuhlii/discussions.

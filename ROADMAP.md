@@ -29,5 +29,5 @@
 ## Public Release & Ecosystem — **In Progress**
 
 - Offline release signing policy and public SHA-256 verification workflow.
-- Project website (`axis_kuhlii_website`), OTA metadata feed structure (`ota_device.schema.json`), and maintainer onboarding checklist (`[TBD]`).
+- Project website (https://axiskuhlii.github.io/axis_kuhlii_website/), OTA metadata feed structure (`ota_device.schema.json`), and maintainer application template published.
 - First signed public build (`[TBD]` — no public binaries released yet).

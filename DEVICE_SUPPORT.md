@@ -1,7 +1,7 @@
 # Axis Kuhlii Device Support Policy
 
 **Current Supported Devices:** *None officially released yet* (Initial bring-up target: Xiaomi Redmi Note 8 `ginkgo`).  
-**Maintainer Applications:** *Opening alongside public release infrastructure (`[TBD]`)*.
+**Maintainer Applications:** *Open via [maintainer application form](https://github.com/axiskuhlii/.github/blob/master/ISSUE_TEMPLATE/maintainer_application.yml)*.
 
 ---
 
@@ -45,4 +45,4 @@ An official device maintainer commits to:
 
 ## 5. Applying for Maintainership
 
-Maintainer onboarding templates, device checklist workflows, and contact details are **`[TBD]`** pending public release activation.
+Submit candidate device trees through the [maintainer application template](https://github.com/axiskuhlii/.github/blob/master/ISSUE_TEMPLATE/maintainer_application.yml) or start a thread at https://github.com/orgs/axiskuhlii/discussions.

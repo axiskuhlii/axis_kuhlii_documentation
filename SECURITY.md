@@ -34,7 +34,7 @@ On active source trees (`ak-17.0` / Android 17):
 
 When public repositories and builds become available, please **do not** disclose high-severity or exploitable vulnerabilities in public GitHub issues.
 
-- **Security Contact:** `[TBD — Private security reporting email / GitHub Private Vulnerability Reporting to be enabled on public repositories]`
+- **Security Contact:** Use GitHub Private Vulnerability Reporting via the Security tab of the affected repository under https://github.com/axiskuhlii (e.g. https://github.com/axiskuhlii/axis_kuhlii_documentation/security/advisories/new).
 - **Expected Report Contents:**
   - Affected component or repository
   - Steps to reproduce or proof-of-concept
