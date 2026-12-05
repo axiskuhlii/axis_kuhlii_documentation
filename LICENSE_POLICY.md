@@ -11,9 +11,10 @@ Axis Kuhlii is committed to strict legal and ethical compliance across the Andro
 | **AOSP Core & Frameworks** | Apache License 2.0 (with BSD/MIT/ISC subcomponents) | Preserve `NOTICE` files, Apache headers, and modification notices |
 | **Axis Kuhlii Custom Apps & Tools** (`KuhliiSettings`, `KuhliiUpdater`, scripts) | Apache License 2.0 | Include standard Apache-2.0 `LICENSE` and copyright header |
 | **Linux Kernel & Kernel Modules** | GNU General Public License v2.0 (`GPL-2.0`) | Must publish complete corresponding source code and defconfig/patches for every shipped binary kernel |
-| **Third-Party Libraries & Fonts** (`Space Grotesk`, `Inter`, `Manrope`, `JetBrains Mono`) | SIL OFL-1.1 / MIT / BSD / etc. | Preserve `OFL.txt` / upstream license text and attribution |
+| **Third-Party Libraries & Fonts** (`Josefin Sans`, `Inter`, `Manrope`, `JetBrains Mono`) | SIL OFL-1.1 / MIT / BSD / etc. | Preserve `OFL.txt` / upstream license text and attribution |
 | **Device Vendor Blobs** | OEM Proprietary / Redistributable Firmware | Never claim ownership; document origin firmware version and extraction path |
-| **Original Brand Artwork** (`logos/`, `icons/`, `wallpapers/`, `bootanimation/`, `social/`) | Project-owned (license TBD upon public repo release — e.g. CC BY-SA 4.0 or project trademark notice) | Brand marks (`Axis Kuhlii` name and emblem) identify official builds and must not be misused to pass unofficial tampered builds as official |
+| **Official Brand Marks** (`logos/`, `icons/`, `social/`, `bootanimation/`) | `CC BY-ND 4.0` + `BRAND_GUIDELINES.md` | May be shared unaltered with attribution; must not be modified or used to pass unofficial or tampered builds as official Axis Kuhlii releases |
+| **Public Documentation & Wallpapers** (`wallpapers/`, `guidelines/`, `*.md`) | `CC BY-SA 4.0` | Open to share and adapt with attribution under the same ShareAlike terms |
 
 ---
 

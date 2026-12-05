@@ -67,4 +67,6 @@ axis_kuhlii_documentation/
 
 ## License
 
-Project documentation and original specifications in this repository are intended for open-source distribution under their respective component licenses as documented in [LICENSE_POLICY.md](LICENSE_POLICY.md). Verify individual file headers and upstream notices before redistribution.
+- Public documentation and wallpapers (`*.md`, `guidelines/`, `wallpapers/`) are licensed under **CC BY-SA 4.0**.
+- Official brand marks (`logos/`, `icons/`, `social/`, `bootanimation/`) are licensed under **CC BY-ND 4.0** subject to [BRAND_GUIDELINES.md](BRAND_GUIDELINES.md).
+- Custom OS source code, scripts, kernel, and bundled fonts retain their respective licenses (`Apache-2.0`, `GPL-2.0`, `OFL-1.1`). See [LICENSE_POLICY.md](LICENSE_POLICY.md) for full compliance rules.
