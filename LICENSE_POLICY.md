@@ -23,7 +23,7 @@ Before importing or cherry-picking **any** commit, driver, or component from an 
 
 1. **Inspect the Source License:** Confirm whether the upstream repository carries an explicit `LICENSE` / `NOTICE` file and verify compatibility with the target Axis Kuhlii component.
 2. **Preserve Git Authorship:** Never squash away upstream `Author`, `Signed-off-by`, or `Co-authored-by` metadata.
-3. **Avoid Unmaintained / Unlicensed Dumps:** Do not copy unattributed code snippets, obfuscated binaries, or branding assets from other ROM projects (including study references such as `xdroid-oss`, `NusantaraProject-ROM`, or `ProjectInfinity-X`).
+3. **Avoid Unmaintained / Unlicensed Dumps:** Do not copy unattributed code snippets, obfuscated binaries, or branding assets from any external ROM project.
 4. **Separate Proprietary Extraction:** Proprietary vendor files remain scoped strictly to device vendor trees (`vendor/<oem>/<codename>`) and must never be committed into core Apache-2.0 ROM repositories.
 
 ---
@@ -39,4 +39,4 @@ By submitting a pull request to an Axis Kuhlii repository, contributors confirm 
 
 ## 4. Attribution & Takedown Contact
 
-License questions, attribution corrections, or compliance inquiries: **`[TBD — Official compliance contact to be published before Phase 2 public source mirrors]`**.
+License questions, attribution corrections, or compliance inquiries: **`[TBD — Official compliance contact pending]`**.
