@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Axis Kuhlii Favicon">
+  <title>Axis Kuhlii Favicon</title>
+  <rect width="32" height="32" rx="7" fill="#1E4D3B"/>
+  <!-- Simplified high-legibility 32px emblem -->
+  <g fill="none" stroke="#C8A45D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 13.5 13 L 11.5 9.5 L 8.5 6.5 L 10 4"/>
+    <path d="M 11.5 9.5 L 13 6.5"/>
+    <path d="M 18.5 13 L 20.5 9.5 L 23.5 6.5 L 22 4"/>
+    <path d="M 20.5 9.5 L 19 6.5"/>
+  </g>
+  <polygon fill="#F4F1EA" points="13,14 19,14 21,19 16,27.5 11,19"/>
+  <polygon fill="#F4F1EA" points="12,15.5 7,13.5 6.5,15.5 11,17.5"/>
+  <polygon fill="#F4F1EA" points="20,15.5 25,13.5 25.5,15.5 21,17.5"/>
+</svg>

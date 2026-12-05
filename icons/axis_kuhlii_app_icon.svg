@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108" role="img" aria-label="Axis Kuhlii Adaptive App Icon">
+  <title>Axis Kuhlii Adaptive App Icon (108dp Canvas)</title>
+  <!-- Background layer -->
+  <rect width="108" height="108" rx="24" fill="#121614"/>
+  <!-- Foreground safe-zone layer (66dp center) -->
+  <g transform="translate(21, 21) scale(0.2578)">
+    <g fill="none" stroke="#C8A45D" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 110 100 L 94 74 L 68 48 L 82 24"/>
+      <path d="M 94 74 L 106 50"/>
+      <path d="M 74 54 L 50 42"/>
+      <path d="M 146 100 L 162 74 L 188 48 L 174 24"/>
+      <path d="M 162 74 L 150 50"/>
+      <path d="M 182 54 L 206 42"/>
+    </g>
+    <g fill="#F4F1EA">
+      <polygon points="96,120 52,102 44,118 86,138"/>
+      <polygon points="160,120 204,102 212,118 170,138"/>
+    </g>
+    <polygon fill="#F4F1EA" points="108,108 148,108 162,148 142,208 128,224 114,208 94,148"/>
+    <polygon fill="#C8A45D" points="128,122 135,148 128,176 121,148"/>
+  </g>
+</svg>
