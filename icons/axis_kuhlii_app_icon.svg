@@ -1,8 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108" role="img" aria-label="Axis Kuhlii Adaptive App Icon">
   <title>Axis Kuhlii Adaptive App Icon (108dp Canvas)</title>
-  <!-- Background layer -->
-  <rect width="108" height="108" rx="24" fill="#121614"/>
-  <!-- Foreground safe-zone layer (66dp center) -->
+  <defs><clipPath id="app_icon_clip"><rect width="108" height="108" rx="24"/></clipPath></defs>
+  <rect width="108" height="108" rx="24" fill="#1E4D3B"/>
+  <g clip-path="url(#app_icon_clip)" fill="none" stroke="#163A2C" stroke-width="2">
+    <path d="M -8 76 C 24 62, 54 74, 116 54"/>
+    <path d="M -8 90 C 26 76, 56 88, 116 68"/>
+    <path d="M -8 104 C 28 90, 58 102, 116 82"/>
+  </g>
+  <rect x="4" y="4" width="100" height="100" rx="21" fill="none" stroke="#2E7459" stroke-opacity="0.45" stroke-width="1.2"/>
   <g transform="translate(21, 21) scale(0.2578)">
     <g fill="none" stroke="#C8A45D" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
       <path d="M 110 100 L 94 74 L 68 48 L 82 24"/>
@@ -18,5 +23,6 @@
     </g>
     <polygon fill="#F4F1EA" points="108,108 148,108 162,148 142,208 128,224 114,208 94,148"/>
     <polygon fill="#C8A45D" points="128,122 135,148 128,176 121,148"/>
+    <polygon fill="#1E4D3B" points="122,204 134,204 128,214"/>
   </g>
 </svg>
