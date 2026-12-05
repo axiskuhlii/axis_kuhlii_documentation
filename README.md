@@ -24,9 +24,9 @@ This repository (`axis_kuhlii_documentation`) holds the project's public brand i
 
 ## Current Project Status
 
-- **Current Phase:** **Phase 1 — Foundation**
-- **Published in this repository:** Brand guidelines, SVG logos/icons/wallpapers, boot animation concept, contributor guide, licensing policy, and security policy.
-- **Not yet released:** AOSP source manifest (`axis_kuhlii_manifest`), ROM source trees, custom Android apps (`KuhliiSettings`, `KuhliiUpdater`), target device builds, OTA infrastructure, and binary downloads.
+- **Current Stage:** **Phase 2–3 Active (Source Manifest, Core Vendor, & Reference Device Tree Published)**
+- **Published across `axiskuhlii`:** Organization profile (`.github`), brand/governance docs (`axis_kuhlii_documentation`), Android 17 source manifest (`axis_kuhlii_manifest`), core vendor config (`axis_kuhlii_vendor`), and initial Xiaomi Redmi Note 8 (`ginkgo`) device tree (`device_xiaomi_ginkgo`).
+- **Not yet released:** Compiled ROM builds, custom Android apps (`KuhliiSettings`, `KuhliiUpdater`), OTA infrastructure, and public binary downloads.
 
 ## Official Identity
 
