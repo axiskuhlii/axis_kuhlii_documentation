@@ -1,5 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Concept 02: Geometric Deer Head (Selected Primary)">
-  <title>Logo Exploration 02 — Geometric Deer Head (Selected)</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Concept 02: Geometric Deer Head (Architectural Study)">
+  <title>Logo Exploration 02 — Geometric Deer Head Architectural Study</title>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#C8A45D" stroke-width="1.5" stroke-opacity="0.32" stroke-dasharray="4 6"/>
+  <line x1="128" y1="14" x2="128" y2="242" stroke="#C8A45D" stroke-width="1.2" stroke-opacity="0.22"/>
   <g fill="none" stroke="#C8A45D" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
     <path d="M 110 100 L 94 74 L 68 48 L 82 24"/>
     <path d="M 94 74 L 106 50"/>
@@ -8,11 +10,10 @@
     <path d="M 162 74 L 150 50"/>
     <path d="M 182 54 L 206 42"/>
   </g>
-  <g fill="#1E4D3B">
-    <polygon points="96,120 52,102 44,118 86,138"/>
-    <polygon points="160,120 204,102 212,118 170,138"/>
-  </g>
-  <polygon fill="#1E4D3B" points="108,108 148,108 162,148 142,208 128,224 114,208 94,148"/>
+  <polygon fill="#1E4D3B" points="96,120 52,102 44,118 86,138"/>
+  <polygon fill="#163A2C" points="160,120 204,102 212,118 170,138"/>
+  <polygon fill="#1E4D3B" points="108,108 128,108 128,224 114,208 94,148"/>
+  <polygon fill="#163A2C" points="128,108 148,108 162,148 142,208 128,224"/>
   <polygon fill="#C8A45D" points="128,122 135,148 128,176 121,148"/>
   <polygon fill="#F4F1EA" points="122,204 134,204 128,214"/>
 </svg>
