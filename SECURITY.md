@@ -1,7 +1,6 @@
 # Axis Kuhlii Security Policy
 
-**Status:** Policy Specification (Phase 1 — Foundation).  
-No official ROM binaries or OTA endpoints exist at this stage.
+**Status:** Policy Specification (Active — Development Stage; no official ROM binaries or OTA endpoints exist yet).  
 
 ---
 
@@ -16,7 +15,7 @@ Security and user privacy are baseline requirements in **Axis Kuhlii OS**, not o
 
 ## 2. Android Security Bulletin (ASB) Strategy
 
-Once Phase 2 source trees are established:
+On active source trees (`ak-17.0` / Android 17):
 - Monthly AOSP Security Bulletins will be integrated into the active release branch on a predictable monthly cadence.
 - Kernel CVEs for supported devices will be tracked against upstream LTS / OEM security tags by each device maintainer.
 - Devices whose maintainers fail to ship critical security updates within policy windows will be marked **Frozen / Unmaintained**.
@@ -48,5 +47,6 @@ When public repositories and builds become available, please **do not** disclose
 
 | Version / Branch | Security Support |
 |---|---|
-| Foundation (`Phase 1` docs & branding) | Active (documentation only) |
+| Documentation & Branding (`master`) | Active |
+| Source Bring-Up (`ak-17.0` / Android 17) | Active (source only — no public binaries yet) |
 | ROM Releases | `[TBD — Not yet released]` |
