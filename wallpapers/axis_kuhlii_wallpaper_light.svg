@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 3120" width="1440" height="3120" role="img" aria-label="Axis Kuhlii Light Mobile Wallpaper">
+  <title>Axis Kuhlii Light Mobile Wallpaper (9:19.5)</title>
+  <rect width="1440" height="3120" fill="#F4F1EA"/>
+  <!-- Architectural Bawean terrain contour strata -->
+  <g fill="none" stroke="#1E4D3B" stroke-width="2.5">
+    <path stroke-opacity="0.14" d="M -80 2320 C 260 2180, 560 2260, 860 2100 C 1120 1960, 1280 2020, 1520 1860"/>
+    <path stroke-opacity="0.20" d="M -80 2420 C 280 2280, 580 2360, 880 2200 C 1140 2060, 1300 2110, 1520 1960"/>
+    <path stroke-opacity="0.26" d="M -80 2520 C 300 2380, 600 2460, 900 2300 C 1160 2160, 1320 2200, 1520 2060"/>
+    <path stroke-opacity="0.32" d="M -80 2620 C 320 2480, 620 2560, 920 2400 C 1180 2260, 1340 2300, 1520 2160"/>
+    <path stroke-opacity="0.18" d="M -80 2720 C 340 2580, 640 2660, 940 2500 C 1200 2360, 1360 2400, 1520 2260"/>
+  </g>
+  <path fill="none" stroke="#9E7B36" stroke-width="2" stroke-opacity="0.4" d="M -80 2570 C 310 2430, 610 2510, 910 2350 C 1170 2210, 1330 2250, 1520 2110"/>
+  <!-- Minimal centered emblem mark -->
+  <g transform="translate(560, 1140) scale(1.25)">
+    <g fill="none" stroke="#9E7B36" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 110 100 L 94 74 L 68 48 L 82 24"/>
+      <path d="M 94 74 L 106 50"/>
+      <path d="M 74 54 L 50 42"/>
+      <path d="M 146 100 L 162 74 L 188 48 L 174 24"/>
+      <path d="M 162 74 L 150 50"/>
+      <path d="M 182 54 L 206 42"/>
+    </g>
+    <g fill="#1E4D3B">
+      <polygon points="96,120 52,102 44,118 86,138"/>
+      <polygon points="160,120 204,102 212,118 170,138"/>
+    </g>
+    <polygon fill="#1E4D3B" points="108,108 148,108 162,148 142,208 128,224 114,208 94,148"/>
+    <polygon fill="#9E7B36" points="128,122 135,148 128,176 121,148"/>
+  </g>
+</svg>
