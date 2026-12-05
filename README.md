@@ -24,9 +24,9 @@ This repository (`axis_kuhlii_documentation`) holds the project's public brand i
 
 ## Current Project Status
 
-- **Current Stage:** **Phase 5 Complete Locally (Awaiting Repository Push — Phase 4 Compile Deferred)**
-- **Published / Authored across `axiskuhlii`:** Organization profile (`.github`), brand/governance & public guides (`axis_kuhlii_documentation`), Android 17 source manifest (`axis_kuhlii_manifest`), vendor assets/RRO/sepolicy (`axis_kuhlii_vendor`), initial `ginkgo` device tree (`device_xiaomi_ginkgo`), and modular companion apps (`axis_kuhlii_settings`, `axis_kuhlii_updater`).
-- **Not yet released:** Compiled ROM builds, OTA binary downloads, and Phase 6 release keys/website.
+- **Current Stage:** **Active Source & Companion Infrastructure (`ak-17.0` — Remote Build Compilation Pending)**
+- **Published / Authored across `axiskuhlii`:** Organization profile (`.github`), brand/governance & release guides (`axis_kuhlii_documentation`), Android 17 source manifest (`axis_kuhlii_manifest`), vendor assets/RRO/sepolicy (`axis_kuhlii_vendor`), initial `ginkgo` device tree (`device_xiaomi_ginkgo`), modular companion apps (`axis_kuhlii_settings`, `axis_kuhlii_updater`), and static web/OTA feed portal (`axis_kuhlii_website`).
+- **Not yet released:** Compiled ROM binary ZIPs and live signed OTA builds.
 
 ## Official Identity
 
@@ -53,6 +53,7 @@ axis_kuhlii_documentation/
 ├── LICENSE_POLICY.md          # Multi-license compliance & attribution strategy
 ├── ROADMAP.md                 # Public project milestones and release policy
 ├── SECURITY.md                # Security patch policy & vulnerability disclosure
+├── SIGNING_GUIDE.md           # Offline release key signing & verification runbook
 ├── bootanimation/             # Boot animation concept, desc.txt, storyboard
 ├── guidelines/                # Color tokens (JSON) and typography specs
 ├── icons/                     # Adaptive app icon, favicon, system badge
@@ -70,6 +71,7 @@ axis_kuhlii_documentation/
 - **[Contributing](CONTRIBUTING.md)** — Naming rules, code/doc review expectations, and attribution hygiene.
 - **[License Policy](LICENSE_POLICY.md)** — Apache 2.0, GPL-2.0, upstream license verification, and `NOTICE` handling.
 - **[Security Policy](SECURITY.md)** — Vulnerability reporting, ASB integration goals, and build signing model.
+- **[Signing Guide](SIGNING_GUIDE.md)** — Offline release key generation, APK/OTA signing, and SHA-256 verification.
 
 ## License
 
