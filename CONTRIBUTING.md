@@ -1,6 +1,6 @@
 # Contributing to Axis Kuhlii
 
-Thank you for your interest in contributing to **Axis Kuhlii** (`axis_kuhlii`). Because the project is currently in **Phase 1 (Foundation)**, contributions focus on documentation, branding refinement, architectural feedback, and tooling preparation.
+Thank you for your interest in contributing to **Axis Kuhlii** (`axis_kuhlii`). Contributions cover documentation, brand assets, AOSP device/vendor configuration, and companion application code.
 
 ---
 
@@ -41,7 +41,7 @@ type(scope): description
 Examples:
 - `style(logo): refine ak monogram antler stroke weight`
 - `docs(license): clarify gpl-2.0 kernel attribution policy`
-- `feat(settings): add battery cycle preference controller` *(future Phase 5)*
+- `feat(settings): add battery cycle preference controller`
 
 Preserve upstream author and `Signed-off-by` attribution when cherry-picking external open-source commits.
 

@@ -23,6 +23,6 @@ This directory defines the visual concept and AOSP `bootanimation.zip` specifica
 
 ## Packaging Reference (Future Build Integration)
 
-When generating raster frames from vector sources in Phase 5 (`axis_kuhlii_vendor`):
+When generating raster frames from vector sources (`axis_kuhlii_vendor`):
 - Store uncompressed (`zip -0r bootanimation.zip desc.txt part0 part1 part2`) as required by AOSP `frameworks/base/cmds/bootanimation`.
 - Provide resolution variants (`1080x2400`, `1440x3120`, `720x1600`) or `trim.txt` crops per screen density bucket.

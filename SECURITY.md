@@ -26,7 +26,7 @@ On active source trees (`ak-17.0` / Android 17):
 
 - **Never use public AOSP `test-keys` for end-user builds.**
 - Release signing keys (`releasekey`, `platform`, `shared`, `media`, `networkstack`, `bluetooth`, `sdk_sandbox`) and AVB keys must be generated offline and stored outside Git repositories.
-- `KuhliiUpdater` (Phase 5–6) will validate OTA package signatures and SHA-256 hashes prior to applying updates.
+- `KuhliiUpdater` validates HTTPS OTA manifests, SHA-256 package digests, and rejects `test-keys` feeds prior to applying updates.
 
 ---
 
