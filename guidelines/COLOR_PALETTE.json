@@ -1,0 +1,95 @@
+{
+  "brand": "Axis Kuhlii",
+  "identifier": "axis_kuhlii",
+  "tagline": "Rare by Nature. Open by Design.",
+  "colors": {
+    "core": {
+      "forest_green": {
+        "hex": "#1E4D3B",
+        "rgb": "30, 77, 59",
+        "role": "Primary brand color. Evokes Bawean Island forest canopy and stability."
+      },
+      "deep_charcoal": {
+        "hex": "#121614",
+        "rgb": "18, 22, 20",
+        "role": "Primary dark surface and dark-mode typography base."
+      },
+      "warm_ivory": {
+        "hex": "#F4F1EA",
+        "rgb": "244, 241, 234",
+        "role": "Primary light surface and dark-mode primary text."
+      },
+      "muted_gold": {
+        "hex": "#C8A45D",
+        "rgb": "200, 164, 93",
+        "role": "Primary accent. Evokes sunlight through forest canopy and endemic rarity."
+      }
+    },
+    "extended": {
+      "pine_slate": {
+        "hex": "#2B6650",
+        "rgb": "43, 102, 80",
+        "role": "Secondary hover/active state for Forest Green."
+      },
+      "moss_tint": {
+        "hex": "#DCE6E1",
+        "rgb": "220, 230, 225",
+        "role": "Subtle light-theme container surface and badge fill."
+      },
+      "obsidian_surface": {
+        "hex": "#1A201D",
+        "rgb": "26, 32, 29",
+        "role": "Elevated dark-mode card and container surface."
+      },
+      "stone_border": {
+        "hex": "#2D3631",
+        "rgb": "45, 54, 49",
+        "role": "Dark-mode hairline borders and dividers."
+      }
+    },
+    "themes": {
+      "dark": {
+        "background": "#0E110F",
+        "surface": "#161B18",
+        "surface_elevated": "#1E2521",
+        "primary": "#2E7459",
+        "on_primary": "#F4F1EA",
+        "accent": "#C8A45D",
+        "text_primary": "#F4F1EA",
+        "text_secondary": "#A7B2AC",
+        "text_muted": "#727D77",
+        "border": "#2A332E"
+      },
+      "light": {
+        "background": "#F4F1EA",
+        "surface": "#FFFFFF",
+        "surface_elevated": "#EAE5DA",
+        "primary": "#1E4D3B",
+        "on_primary": "#FFFFFF",
+        "accent": "#9E7B36",
+        "text_primary": "#121614",
+        "text_secondary": "#46524C",
+        "text_muted": "#6E7A74",
+        "border": "#D8D2C5"
+      }
+    },
+    "semantic": {
+      "success": {
+        "light": "#1E6F4E",
+        "dark": "#4CAF84"
+      },
+      "warning": {
+        "light": "#A8741A",
+        "dark": "#DDA84F"
+      },
+      "error": {
+        "light": "#B33A3A",
+        "dark": "#E06C6C"
+      },
+      "info": {
+        "light": "#2C5E7A",
+        "dark": "#5FA1C4"
+      }
+    }
+  }
+}
