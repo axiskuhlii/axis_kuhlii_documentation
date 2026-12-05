@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" width="520" height="120" role="img" aria-label="Concept 05: Minimalist Axis Kuhlii Wordmark">
+  <title>Logo Exploration 05 — Minimalist Axis Kuhlii Wordmark</title>
+  <g fill="none" stroke="#121614" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" transform="translate(56, 37)">
+    <path d="M 0 46 L 16 0 L 32 46"/>
+    <path d="M 6 32 L 26 32"/>
+    <path d="M 48 0 L 76 46"/>
+    <path d="M 76 0 L 48 46"/>
+    <path d="M 94 0 L 94 46"/>
+    <path d="M 136 8 C 136 2, 114 0, 112 10 C 110 22, 138 22, 138 35 C 138 46, 114 48, 110 40"/>
+    <path d="M 176 0 L 176 46"/>
+    <path stroke="#C8A45D" d="M 176 26 L 204 0"/>
+    <path d="M 184 19 L 204 46"/>
+    <path d="M 222 0 L 222 32 C 222 48, 250 48, 250 32 L 250 0"/>
+    <path d="M 270 0 L 270 46"/>
+    <path d="M 298 0 L 298 46"/>
+    <path d="M 270 23 L 298 23"/>
+    <path d="M 318 0 L 318 46 L 342 46"/>
+    <path d="M 358 0 L 358 46"/>
+    <path d="M 378 0 L 378 46"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Concept 03: Abstract Antler Symbol">
+  <title>Logo Exploration 03 — Abstract Antler Symbol</title>
+  <g fill="none" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Central stem / axis base -->
+    <path stroke="#1E4D3B" d="M 128 212 L 128 156"/>
+    <path stroke="#1E4D3B" d="M 128 168 L 76 116 L 54 62"/>
+    <path stroke="#1E4D3B" d="M 128 168 L 180 116 L 202 62"/>
+    <!-- Inner symmetrical tines in Muted Gold -->
+    <path stroke="#C8A45D" d="M 98 138 L 106 82"/>
+    <path stroke="#C8A45D" d="M 158 138 L 150 82"/>
+    <path stroke="#C8A45D" d="M 68 96 L 38 82"/>
+    <path stroke="#C8A45D" d="M 188 96 L 218 82"/>
+  </g>
+</svg>

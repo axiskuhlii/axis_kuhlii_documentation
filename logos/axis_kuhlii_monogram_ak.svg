@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Axis Kuhlii AK Monogram">
+  <title>Axis Kuhlii AK Monogram</title>
+  <rect width="256" height="256" rx="48" fill="#121614"/>
+  <g fill="none" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Geometric A -->
+    <path stroke="#F4F1EA" d="M 48 192 L 88 64 L 118 192"/>
+    <path stroke="#F4F1EA" d="M 62 152 L 106 152"/>
+    <!-- Geometric K with antler-fork upper arm -->
+    <path stroke="#F4F1EA" d="M 140 64 L 140 192"/>
+    <path stroke="#F4F1EA" d="M 140 134 L 200 192"/>
+    <path stroke="#C8A45D" d="M 140 134 L 170 96 L 202 58"/>
+    <path stroke="#C8A45D" d="M 170 96 L 170 62"/>
+  </g>
+</svg>

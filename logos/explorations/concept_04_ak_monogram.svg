@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Concept 04: AK Monogram">
+  <title>Logo Exploration 04 — AK Monogram</title>
+  <g fill="none" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#121614" d="M 48 192 L 88 64 L 118 192"/>
+    <path stroke="#121614" d="M 62 152 L 106 152"/>
+    <path stroke="#1E4D3B" d="M 140 64 L 140 192"/>
+    <path stroke="#1E4D3B" d="M 140 134 L 200 192"/>
+    <path stroke="#C8A45D" d="M 140 134 L 170 96 L 202 58"/>
+    <path stroke="#C8A45D" d="M 170 96 L 170 62"/>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Concept 01: Bawean Deer Silhouette">
+  <title>Logo Exploration 01 — Minimalist Bawean Deer Silhouette</title>
+  <!-- Continuous minimalist side-profile silhouette -->
+  <path fill="#1E4D3B" d="M 62 204 L 78 136 C 84 114, 102 104, 130 104 L 154 104 C 166 104, 174 96, 178 82 L 184 58 L 206 52 L 204 64 L 186 76 C 184 102, 178 122, 168 136 L 176 204 L 160 204 L 150 144 L 100 144 L 82 204 Z"/>
+  <!-- Swept 3-tine antler -->
+  <g fill="none" stroke="#C8A45D" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 176 58 C 168 42, 152 30, 140 20"/>
+    <path d="M 164 42 L 174 22"/>
+    <path d="M 172 52 L 190 36"/>
+  </g>
+</svg>
