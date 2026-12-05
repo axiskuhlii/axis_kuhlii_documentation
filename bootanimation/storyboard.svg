@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="1280" height="560" role="img" aria-label="Axis Kuhlii Boot Animation Storyboard">
+  <title>Axis Kuhlii Boot Animation Storyboard (part0 -> part1 -> part2)</title>
+  <rect width="1280" height="560" fill="#121614"/>
+  <text x="48" y="48" fill="#F4F1EA" font-family="Inter, -apple-system, sans-serif" font-size="20" font-weight="600">AXIS KUHLII OS — BOOT ANIMATION STORYBOARD</text>
+  <text x="48" y="74" fill="#A7B2AC" font-family="Inter, -apple-system, sans-serif" font-size="13">60 FPS · 1080×2400 Base Canvas · OLED Dark (#0E110F)</text>
+
+  <!-- Frame 1: part0 Antler Trace -->
+  <g transform="translate(48, 104)">
+    <rect width="260" height="390" rx="24" fill="#0E110F" stroke="#2A332E" stroke-width="2"/>
+    <g transform="translate(76, 110) scale(0.42)">
+      <g fill="none" stroke="#C8A45D" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 110 100 L 94 74 L 68 48 L 82 24"/>
+        <path d="M 94 74 L 106 50"/>
+        <path d="M 146 100 L 162 74 L 188 48 L 174 24"/>
+        <path d="M 162 74 L 150 50"/>
+      </g>
+    </g>
+    <text x="20" y="346" fill="#C8A45D" font-family="monospace" font-size="12">part0 · 0000–0029</text>
+    <text x="20" y="366" fill="#A7B2AC" font-family="Inter, sans-serif" font-size="12">1. Antler vector trace</text>
+  </g>
+
+  <!-- Frame 2: part0 Emblem Assembly -->
+  <g transform="translate(356, 104)">
+    <rect width="260" height="390" rx="24" fill="#0E110F" stroke="#2A332E" stroke-width="2"/>
+    <g transform="translate(76, 110) scale(0.42)">
+      <g fill="none" stroke="#C8A45D" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 110 100 L 94 74 L 68 48 L 82 24"/>
+        <path d="M 94 74 L 106 50"/>
+        <path d="M 74 54 L 50 42"/>
+        <path d="M 146 100 L 162 74 L 188 48 L 174 24"/>
+        <path d="M 162 74 L 150 50"/>
+        <path d="M 182 54 L 206 42"/>
+      </g>
+      <g fill="#1E4D3B">
+        <polygon points="96,120 52,102 44,118 86,138"/>
+        <polygon points="160,120 204,102 212,118 170,138"/>
+      </g>
+      <polygon fill="#1E4D3B" points="108,108 148,108 162,148 142,208 128,224 114,208 94,148"/>
+      <polygon fill="#C8A45D" points="128,122 135,148 128,176 121,148"/>
+    </g>
+    <text x="20" y="346" fill="#C8A45D" font-family="monospace" font-size="12">part0 · 0030–0059</text>
+    <text x="20" y="366" fill="#A7B2AC" font-family="Inter, sans-serif" font-size="12">2. Head &amp; ear facets appear</text>
+  </g>
+
+  <!-- Frame 3: part1 Loop -->
+  <g transform="translate(664, 104)">
+    <rect width="260" height="390" rx="24" fill="#0E110F" stroke="#1E4D3B" stroke-width="2"/>
+    <g transform="translate(76, 98) scale(0.42)">
+      <g fill="none" stroke="#C8A45D" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 110 100 L 94 74 L 68 48 L 82 24"/>
+        <path d="M 94 74 L 106 50"/>
+        <path d="M 74 54 L 50 42"/>
+        <path d="M 146 100 L 162 74 L 188 48 L 174 24"/>
+        <path d="M 162 74 L 150 50"/>
+        <path d="M 182 54 L 206 42"/>
+      </g>
+      <g fill="#F4F1EA">
+        <polygon points="96,120 52,102 44,118 86,138"/>
+        <polygon points="160,120 204,102 212,118 170,138"/>
+      </g>
+      <polygon fill="#F4F1EA" points="108,108 148,108 162,148 142,208 128,224 114,208 94,148"/>
+      <polygon fill="#C8A45D" points="128,122 135,148 128,176 121,148"/>
+    </g>
+    <text x="130" y="236" text-anchor="middle" fill="#F4F1EA" font-family="Inter, sans-serif" font-size="15" font-weight="600" letter-spacing="4">AXIS KUHLII</text>
+    <line x1="92" y1="254" x2="168" y2="254" stroke="#C8A45D" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="20" y="346" fill="#4CAF84" font-family="monospace" font-size="12">part1 · 0060–0149 (loop)</text>
+    <text x="20" y="366" fill="#A7B2AC" font-family="Inter, sans-serif" font-size="12">3. Wordmark &amp; pulse line</text>
+  </g>
+
+  <!-- Frame 4: part2 Exit -->
+  <g transform="translate(972, 104)">
+    <rect width="260" height="390" rx="24" fill="#0E110F" stroke="#2A332E" stroke-width="2"/>
+    <g opacity="0.25" transform="translate(76, 98) scale(0.42)">
+      <g fill="none" stroke="#C8A45D" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M 110 100 L 94 74 L 68 48 L 82 24"/>
+        <path d="M 146 100 L 162 74 L 188 48 L 174 24"/>
+      </g>
+      <polygon fill="#F4F1EA" points="108,108 148,108 162,148 142,208 128,224 114,208 94,148"/>
+    </g>
+    <text x="130" y="236" text-anchor="middle" fill="#F4F1EA" fill-opacity="0.2" font-family="Inter, sans-serif" font-size="15" font-weight="600" letter-spacing="4">AXIS KUHLII</text>
+    <text x="20" y="346" fill="#C8A45D" font-family="monospace" font-size="12">part2 · 0150–0173</text>
+    <text x="20" y="366" fill="#A7B2AC" font-family="Inter, sans-serif" font-size="12">4. Clean fade to SystemUI</text>
+  </g>
+</svg>
