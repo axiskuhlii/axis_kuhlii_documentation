@@ -96,7 +96,7 @@ Machine-readable tokens are stored in `guidelines/COLOR_PALETTE.json`.
 
 Full specifications reside in `guidelines/TYPOGRAPHY.md`.
 
-- **Display / Headlines:** **Space Grotesk** (500–700)
+- **Display / Headlines:** **Josefin Sans** (500–700)
 - **UI & Documentation Body:** **Inter** (400–600), with **Manrope** as geometric alternative
 - **Code / Identifiers:** **JetBrains Mono** or **Geist Mono** (400–500)
 
