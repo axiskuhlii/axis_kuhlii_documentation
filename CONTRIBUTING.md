@@ -60,4 +60,5 @@ Before submitting any contribution:
 ## 5. Community & Communication
 
 - **GitHub Organization:** https://github.com/axiskuhlii
-- **Maintainer Contact / Issue Tracker / Review Channels:** `[TBD — To be published once core Phase 2 repositories are initialized]`
+- **Issue Tracker:** GitHub Issues on repositories under https://github.com/axiskuhlii
+- **Maintainer Contact / Chat Channels:** `[TBD]`
